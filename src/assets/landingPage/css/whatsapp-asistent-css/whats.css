@@ -1,0 +1,164 @@
+.container-Whatsapp{
+    position:fixed;
+	width:50px;
+	height:50px;
+	bottom: 2.5rem;
+    right: 0;
+	color:#FFF;
+	border-radius:50px;
+	text-align:center;
+    font-size:30px;
+	box-shadow: 2px 2px 3px #030e2ca9;
+    z-index:2;
+    margin-right: 39px;
+    
+}
+
+.float-whatsapp, .animatedOff{
+    background-color:#0b4b1e;
+    border-radius:50px;
+    animation: popup .8s linear infinite;
+    width:50px;
+	height:50px;
+}
+
+.animatedOff{
+    animation: none;
+}
+
+.container-Whatsapp .float-whatsapp img, .animatedOff img{
+    width: 50px;
+    cursor: pointer;
+}
+
+@keyframes popup {
+    0%{
+        width:50px;
+	    height:50px;
+    }
+
+    50%{
+        width:51px;
+        background-color: #16883a;
+    }
+
+    100%{
+        width:52px;
+	    height:50px;
+        background-color: #0c4d1f;
+    }
+}
+
+.container-Whatsapp .disactived__chat-whatapp{
+    display: none;
+}
+
+.container-Whatsapp .chat-whatsapp{
+    background-color: aliceblue;
+    position: absolute;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 15rem;
+    height: 10rem;
+    padding: 10px;
+    right: 1.7rem;
+    bottom: 3.6rem;
+    transition: .5s;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.closed-chat img{
+    width: 25px;
+    background-color: #cecece;
+    border-radius: 50%;
+    padding: 4px;
+    cursor: pointer;
+    float: right;
+    position: relative;
+}
+
+.conversation-chat{
+    display: flex;
+    margin-top: 20px;
+}
+.conversation-chat img{
+    width: 50px;
+	height: 50px;
+    object-fit: cover;
+	border-radius: 50%;
+	
+}
+
+.conversation-chat .popup-text{
+    margin-top: 15px;
+}
+
+.conversation-chat p{
+    font-size: 11px;
+    margin: auto 10px;
+    color: #000000;
+    background-color: #c0c0c0;
+    border-radius: 15px;
+    padding: 5px 2px 8px 10px;
+    border-top-left-radius: 0px;
+    font-weight: 600;
+	text-align: left;
+}
+
+.conversation-chat .popup{
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    border-left: 2px solid transparent; 
+    border-right: 10px solid transparent; 
+    border-bottom: 10px solid #c4c4c4; 
+    transform: rotate(180deg);
+}
+
+.chat-whatsapp .send-message{
+    margin-top: 1rem;
+    display: flex;
+	align-items: center;
+    justify-content: space-between;
+}
+
+.send-message .btn-submit{
+    border: none;
+    background-color: transparent;
+	
+}
+
+.send-message .btn-submit img{
+    width: 35px;
+    border-radius: 50%;
+    border: 1.5px solid #16883a;
+    background-color: #16883a;
+    padding: 5px;
+}
+
+.send-message .field-text-message{
+    background-color: transparent;
+    border: 1.5px solid #b1b1b1;
+    border-radius: 25px;
+    padding: 4px 12px;
+    margin-top: 3px;
+	margin-right: 5px;
+	width: 100%;
+	height: 30px;
+	position: relative;
+	font-size: 14px;
+}
+
+.send-message .field-text-message:focus{
+    outline: 1px solid #9e9e9e;
+}
+
+
+@media screen and (max-width:430px){
+    .chat-whatsapp .send-message{
+        margin-top: 2.4rem;
+    }
+}

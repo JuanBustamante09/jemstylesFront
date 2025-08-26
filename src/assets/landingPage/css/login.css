@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Belanosima:wght@400;600&family=Libre+Baskerville:wght@400;700&display=swap');
+/* font-family: 'Belanosima', sans-serif;
+font-family: 'Libre Baskerville', serif; */
+
+.contain__login{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Belanosima', sans-serif;
+    flex-direction: column;
+}
+
+.title__login{
+    font-size: 2.5rem;
+    margin-bottom: .4rem;
+}
+
+.form__login{
+    margin-top: -1rem;
+    width: 35%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.2rem;
+    flex-direction: column;
+    background-color: rgba(238, 238, 238, 0);
+}
+
+.reference-logo__login{
+    display: block;
+    width: 50%;
+}
+
+.form-control__login{
+    margin: 4rem 0 2rem 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-control__login input{
+    margin: 15px 0;
+    border: none;
+    background-color: transparent;
+    border-bottom: 4px solid #c0c0c0;
+}
+
+.form-control__login input::placeholder{
+    font-size: 18px;
+}
+
+.form-control__login input:focus{
+    outline: none;
+    border-bottom: 4px solid #747373;
+}
+
+.reset-password__login{
+    margin-top: 15px;
+    color: #181818;
+}
+
+.btn__login{
+    background-color: transparent;
+    margin: 2rem 0;
+    padding: 5px 0;
+    font-size: 18px;
+    border-radius: 20px;
+    color: #fff;
+    border: 3px solid #000;
+    background-color: #000;
+}
+
+.btn__login:hover{
+    color: #000;
+    border: 2px solid #575757;
+    background-color: #fff;
+    transition: .2s ease-in;
+}
+
+.register-user__login{
+    text-align: center;
+    color: #525151;
+    text-decoration: underline;
+}
+
+.register-user__login:hover{
+    color: #999898;
+}
