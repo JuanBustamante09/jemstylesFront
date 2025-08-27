@@ -15,6 +15,8 @@ import '../../../assets/landingPage/css/Home.css'
 export function Body(){
   const getCookie = cookies.get('token_session');
   const categorie = "1,2,3"
+  const tokenFromCookie = Cookies.get('token_session');
+        console.log('Token desde cookie:', tokenFromCookie);
   console.log('token home: '+getCookie)
 
   useEffect(() => {
